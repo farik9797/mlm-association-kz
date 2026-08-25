@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Документ стандартов с печатью Ассоциации">
+  <!-- Ассоциация МЛМ предпринимателей Казахстана. Мотив повторяет assets/col-1.jpg:
+       светлый лист на тёмно-синем фоне и золотая печать. -->
+  <defs>
+    <radialGradient id="st-bg" cx="50%" cy="4%" r="108%">
+      <stop offset="0" stop-color="#0e4a7a"/>
+      <stop offset="45%" stop-color="#0a2c5c"/>
+      <stop offset="100%" stop-color="#04122b"/>
+    </radialGradient>
+    <pattern id="st-grid" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M50 0V50M0 50H50" fill="none" stroke="#ffffff" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="st-sheet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#dae5f1"/>
+    </linearGradient>
+    <linearGradient id="st-seal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f5b641"/>
+      <stop offset="100%" stop-color="#d38505"/>
+    </linearGradient>
+    <filter id="st-shadow" x="-30%" y="-30%" width="170%" height="170%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#020c1e" flood-opacity=".55"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#st-bg)"/>
+  <rect width="800" height="450" fill="url(#st-grid)"/>
+
+  <!-- фоновые узлы -->
+  <g fill="#3fb6d8" fill-opacity=".45">
+    <circle cx="108" cy="96" r="4"/><circle cx="176" cy="150" r="3"/><circle cx="690" cy="118" r="3.5"/>
+    <circle cx="128" cy="356" r="3.5"/><circle cx="666" cy="360" r="3"/>
+  </g>
+  <g stroke="#3fb6d8" stroke-opacity=".22" stroke-width="1.2" fill="none">
+    <path d="M108 96 L176 150"/><path d="M666 360 L690 118"/>
+  </g>
+  <circle cx="726" cy="252" r="4.5" fill="#e89808" fill-opacity=".7"/>
+
+  <!-- задний лист -->
+  <g transform="rotate(-7 400 225)">
+    <rect x="286" y="86" width="228" height="286" rx="10" fill="#c3d4e6" fill-opacity=".55"/>
+  </g>
+
+  <!-- основной лист со стандартами -->
+  <g transform="rotate(3 400 225)" filter="url(#st-shadow)">
+    <rect x="300" y="76" width="236" height="298" rx="12" fill="url(#st-sheet)"/>
+    <rect x="330" y="112" width="92" height="12" rx="6" fill="#082860"/>
+    <g fill="#9db3cb">
+      <rect x="330" y="150" width="176" height="9" rx="4.5"/>
+      <rect x="330" y="174" width="176" height="9" rx="4.5"/>
+      <rect x="330" y="198" width="140" height="9" rx="4.5"/>
+      <rect x="330" y="222" width="176" height="9" rx="4.5"/>
+      <rect x="330" y="246" width="116" height="9" rx="4.5"/>
+    </g>
+    <rect x="330" y="270" width="72" height="9" rx="4.5" fill="#0898c0"/>
+  </g>
+
+  <!-- золотая печать с лентами -->
+  <g transform="translate(496 292)">
+    <path d="M-26 6 L-40 62 L-14 50 L-2 74 L6 22 Z" fill="#c47a04"/>
+    <path d="M26 6 L40 62 L14 50 L2 74 L-6 22 Z" fill="#e0930a"/>
+    <circle cx="0" cy="0" r="40" fill="url(#st-seal)"/>
+    <circle cx="0" cy="0" r="30" fill="none" stroke="#8f5a02" stroke-opacity=".55" stroke-width="3"/>
+    <path d="M-13 1 l9 9 l18 -19" fill="none" stroke="#fff3d8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

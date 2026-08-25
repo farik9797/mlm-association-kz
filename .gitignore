@@ -1,0 +1,13 @@
+# secrets — never commit
+password.md
+
+# внутренние материалы клиента: бриф с ФИО и телефоном, исходный архив
+uploads/
+brief-clean.txt
+Архив.zip
+
+# скаффолдинг стартера, в сайте не используется
+support.js
+
+# служебное
+.DS_Store

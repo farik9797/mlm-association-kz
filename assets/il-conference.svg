@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Отраслевая конференция: сцена и ряды зала">
+  <!-- Ассоциация МЛМ предпринимателей Казахстана. Ряды рассчитаны по дугам
+       радиусов 168/212/256/300 от точки (400,96), сектор 34°–146°. -->
+  <defs>
+    <radialGradient id="cf-bg" cx="50%" cy="4%" r="108%">
+      <stop offset="0" stop-color="#0e4a7a"/>
+      <stop offset="45%" stop-color="#0a2c5c"/>
+      <stop offset="100%" stop-color="#04122b"/>
+    </radialGradient>
+    <pattern id="cf-grid" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M50 0V50M0 50H50" fill="none" stroke="#ffffff" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="cf-screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4f8fb"/>
+      <stop offset="100%" stop-color="#cddcec"/>
+    </linearGradient>
+    <radialGradient id="cf-stage" cx="50%" cy="0%" r="80%">
+      <stop offset="0" stop-color="#3fb6d8" stop-opacity=".30"/>
+      <stop offset="100%" stop-color="#3fb6d8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#cf-bg)"/>
+  <rect width="800" height="450" fill="url(#cf-grid)"/>
+
+  <!-- световой конус со сцены в зал -->
+  <path d="M400 84 L206 402 H594 Z" fill="url(#cf-stage)"/>
+
+  <!-- экран на сцене -->
+  <rect x="306" y="34" width="188" height="104" rx="8" fill="url(#cf-screen)"/>
+  <g fill="#8fa8c4">
+    <rect x="326" y="56" width="96" height="7" rx="3.5"/>
+    <rect x="326" y="74" width="148" height="6" rx="3"/>
+    <rect x="326" y="90" width="126" height="6" rx="3"/>
+  </g>
+  <rect x="326" y="108" width="52" height="7" rx="3.5" fill="#e89808"/>
+
+  <!-- трибуна и выступающий -->
+  <circle cx="400" cy="160" r="11" fill="#e1faff"/>
+  <path d="M377 196a23 23 0 0 1 46 0z" fill="#e1faff" fill-opacity=".9"/>
+
+  <!-- ряды зала: бирюзовые места, отдельные золотые акценты -->
+  <g fill="#3fb6d8" fill-opacity=".9">
+    <circle cx="539" cy="190" r="8"/><circle cx="502" cy="230" r="8"/><circle cx="454" cy="255" r="8"/>
+    <circle cx="346" cy="255" r="8"/><circle cx="298" cy="230" r="8"/><circle cx="261" cy="190" r="8"/>
+  </g>
+  <g fill="#3fb6d8" fill-opacity=".76">
+    <circle cx="576" cy="215" r="8"/><circle cx="542" cy="254" r="8"/><circle cx="500" cy="283" r="8"/>
+    <circle cx="451" cy="302" r="8"/><circle cx="400" cy="308" r="8"/><circle cx="349" cy="302" r="8"/>
+    <circle cx="258" cy="254" r="8"/><circle cx="224" cy="215" r="8"/>
+  </g>
+  <g fill="#3fb6d8" fill-opacity=".58">
+    <circle cx="612" cy="239" r="7.5"/><circle cx="580" cy="278" r="7.5"/><circle cx="498" cy="333" r="7.5"/>
+    <circle cx="450" cy="347" r="7.5"/><circle cx="400" cy="352" r="7.5"/><circle cx="350" cy="347" r="7.5"/>
+    <circle cx="302" cy="333" r="7.5"/><circle cx="258" cy="309" r="7.5"/><circle cx="220" cy="278" r="7.5"/>
+    <circle cx="188" cy="239" r="7.5"/>
+  </g>
+  <g fill="#3fb6d8" fill-opacity=".4">
+    <circle cx="649" cy="264" r="7"/><circle cx="618" cy="302" r="7"/><circle cx="582" cy="335" r="7"/>
+    <circle cx="541" cy="361" r="7"/><circle cx="496" cy="380" r="7"/><circle cx="449" cy="392" r="7"/>
+    <circle cx="400" cy="396" r="7"/><circle cx="351" cy="392" r="7"/><circle cx="304" cy="380" r="7"/>
+    <circle cx="218" cy="335" r="7"/><circle cx="182" cy="302" r="7"/><circle cx="151" cy="264" r="7"/>
+  </g>
+  <g fill="#e89808">
+    <circle cx="400" cy="264" r="8"/>
+    <circle cx="300" cy="283" r="8" fill-opacity=".9"/>
+    <circle cx="542" cy="309" r="7.5" fill-opacity=".8"/>
+    <circle cx="259" cy="361" r="7" fill-opacity=".7"/>
+  </g>
+</svg>
